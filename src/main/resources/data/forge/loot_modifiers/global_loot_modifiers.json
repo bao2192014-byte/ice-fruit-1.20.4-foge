@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "entries": [
+    "icefruit:igloo",
+    "icefruit:shipwreck",
+    "icefruit:buried_treasure",
+    "icefruit:end_city",
+    "icefruit:bastion_treasure",
+    "icefruit:bastion_other"
+  ]
+}

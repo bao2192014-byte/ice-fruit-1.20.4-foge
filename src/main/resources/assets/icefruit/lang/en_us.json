@@ -1,0 +1,23 @@
+{
+  "item.icefruit.ice_fruit": "Ice Fruit",
+  "block.icefruit.ice_floor": "Frost Floor",
+  "block.icefruit.ice_cage": "Ice Cage",
+  "block.icefruit.ice_spike": "Ice Spike",
+  "effect.icefruit.frozen": "Frozen",
+  "itemGroup.icefruit": "Ice Fruit",
+  "entity.icefruit.ice_spear": "Ice Spear",
+  "entity.icefruit.ice_bird": "Ice Bird",
+  "entity.icefruit.spike_wave": "Ice Surge",
+  "tooltip.icefruit.type": "Elemental (Logia) fruit",
+  "tooltip.icefruit.skills": "Hold right-click to eat. Z X C V F",
+  "message.icefruit.eaten": "You have gained the power of Ice!",
+  "message.icefruit.mastery": "Requires mastery %s",
+  "message.icefruit.energy": "Not enough energy",
+  "message.icefruit.spawned": "A chill in the air... an Ice Fruit appeared near %s, %s, %s",
+  "key.categories.icefruit": "Ice Fruit",
+  "key.icefruit.spears": "Ice Spears",
+  "key.icefruit.surge": "Ice Surge",
+  "key.icefruit.bird": "Ice Bird",
+  "key.icefruit.epoch": "Glacial Epoch",
+  "key.icefruit.skate": "Ice Skating"
+}
